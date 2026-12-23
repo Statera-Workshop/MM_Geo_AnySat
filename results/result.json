@@ -1,0 +1,17 @@
+{
+ "name": "pub_anysat",
+ "group": "PUB_A",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "loads, stable output (example input only)",
+ "metric": "output shape",
+ "value": null,
+ "chance": null,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.004,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-23 13:31",
+ "notes": "AnySat (Astruc et al. 2025) via torch.hub gastruc/anysat; hub entry anysat, synthetic NAIP tile; output (2, 768); example input only (no matching data on the server); seed 777"
+}
